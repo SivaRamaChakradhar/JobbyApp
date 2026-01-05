@@ -1,0 +1,44 @@
+.salary-list-item {
+  padding-left: 5px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.circle {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  width: 20px;
+  height: 20px;
+
+  border-radius: 50%;
+  border: 2px solid #333;
+  background-color: #fff;
+
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  margin-right: 10px;
+}
+
+.circle:checked::after {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background-color: #6366f1;
+}
+
+.circle:hover {
+  border-color: #6366f1;
+}
+
+.salary-list-item label {
+  font-family: 'Roboto';
+  font-size: 15px;
+  font-weight: 400;
+  cursor: pointer;
+}

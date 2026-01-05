@@ -1,0 +1,154 @@
+/* Page background */
+* {
+  box-sizing: border-box;
+  font-family: 'Roboto';
+  color: #ffffff;
+}
+.jobItembg {
+  background-color: #000000;
+  min-height: 100vh;
+  padding: 20px 10px;
+}
+
+/* Job Card container */
+.job-details-bg {
+  background-color: #202020;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+/* Header row */
+.logo-title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.companyLogoImg {
+  height: 60px;
+  margin-right: 12px;
+}
+
+/* Title + Rating */
+.title-rating {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+/* Job meta info */
+.job-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.details {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Section headings */
+.des-head,
+.skills-heading {
+  color: #ffffff;
+  font-weight: 500;
+  margin: 16px 0 10px;
+  font-size: 18px;
+}
+
+/* Description text */
+.job-description {
+  color: #ffffff;
+  font-size: 15px;
+  font-family: 'Roboto';
+  margin-bottom: 12px;
+}
+
+/* Website link area */
+.companyUrl {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.stylelink,
+.companyUrl a {
+  text-decoration: none;
+  color: #b6c5ff;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Skills */
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skill-item img {
+  width: 36px;
+  height: 36px;
+}
+
+/* Life at Company */
+.life-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.life-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.similar-jobs-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  list-style: none;
+  padding-left: 0;
+  margin-top: 16px;
+}
+
+.similar-job-item {
+  background-color: #202020;
+  border-radius: 10px;
+  padding: 16px;
+}

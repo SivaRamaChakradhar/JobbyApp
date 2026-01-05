@@ -1,0 +1,69 @@
+* {
+  font-family: 'Roboto';
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+.job-link {
+  text-decoration: none;
+}
+.jobCard {
+  background-color: #202020;
+  padding: 20px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+.logo-title {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.companyLogoImg {
+  height: 60px;
+  margin-right: 10px;
+}
+.title-rating {
+  margin-left: 5px;
+}
+.title {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.rating {
+  gap: 5px;
+  color: #ffffff;
+  font-size: 15px;
+  display: flex;
+  padding-top: 5px;
+  align-items: center;
+}
+.job-info {
+  display: flex;
+  justify-content: space-between;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+.details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+}
+.item {
+  gap: 5px;
+  display: flex;
+  align-items: center;
+}
+.des-head {
+  color: #ffffff;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.job-description {
+  color: #ffffff;
+  font-size: 15px;
+  font-family: 'Roboto';
+  font-weight: 400;
+}

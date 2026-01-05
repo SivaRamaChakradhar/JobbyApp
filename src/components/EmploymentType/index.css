@@ -1,0 +1,16 @@
+.employ-list-item {
+  padding-left: 5px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+.square {
+  height: 20px;
+  width: 20px;
+  margin-right: 10px;
+}
+label {
+  font-family: 'Roboto';
+  font-size: 15px;
+  font-weight: 400;
+}
